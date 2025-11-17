@@ -1,0 +1,14 @@
+.container {
+  display: flex;
+}
+.tag {
+  padding: 5px 10px;
+  margin-left: 15px;
+  color: #dc16dc;
+  background-color: #e5eaa1;
+}
+input {
+  display: inline-block;
+  background-color: #a1eaa2;
+  padding-left: 15px;
+}
